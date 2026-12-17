@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Frost Palace </title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link href="style.css" rel="stylesheet"> 
+</head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<body style=" background: radial-gradient(circle at left, rgb(79, 195, 232) ,#2f8f6b);  overflow-x: hidden;" > 
+  <header>   
+<nav class="B3">  
+    <ul class="B1">
+        <li> <a href="index.html" > Home</a></li>
+        <li><a href="services.html"> services </a></li>
+         <li> <a href="galerie.html"> Galerie</a></li>
+    <li><a href="contact.html">contact </a> </li>
+    <li class="A2"><img src=" image/LOGO.png"width="250px" alt="Black Frost Palace Logo"></li>
+  </ul>
+</nav> 
+</header>
+<main>   
+<div id="C">
+<h5>Entrez dans un sanctuaire de sérénité où le raffinement se mêle à la beauté côtière.</h5>
+<p>Au Black Frost Palace, chaque séjour vous offre des panoramas spectaculaires sur l’océan et un confort absolu. Nos chambres et suites élégantes sont pensées pour allier style et détente. Savourez une cuisine gastronomique, profitez de soins spa relaxants, participez à des séances de yoga, et accédez directement à la plage, le tout dans une atmosphère unique et inspirante.</p>
+</div>
+<div class="C1">
+<img src=" image/lobby-riu-palace-tikida-taghazout-3.jpg" width="400px" height="500px">
+<img src=" image/plage.webp" width="400px" height="500px">
+</div>
+
+
+
+<input type="checkbox" id="openGallery" hidden>
+
+<label for="openGallery" class="C2">
+  SEE ALL PHOTOS
+</label>
+
+
+<input type="radio" name="slide" id="hotel" checked hidden>
+<input type="radio" name="slide" id="pool" hidden>
+<input type="radio" name="slide" id="restaurants" hidden>
+<input type="radio" name="slide" id="golf" hidden>
+<input type="radio" name="slide" id="sports" hidden>
+<input type="radio" name="slide" id="spa" hidden>
+<div class="overlay">
+  <label for="openGallery" class="C3"></label>
+
+  <div class="panel">
+    <label for="openGallery" class="C8">✕</label>
+
+  
+    <div class="C4">
+      <label for="hotel">HOTEL</label>
+      <label for="pool">SWIMMING POOL</label>
+      <label for="restaurants">RESTAURANTS</label>
+      <label for="golf">GOLF</label>
+      <label for="sports">SPORTS & LEISURE</label>
+      <label for="spa">SPA</label>
+    </div>
+
+
+    <div class="C5">
+      
+
+      <div class="C6 hotel-gallery">
+        <img src=" image/lobby-riu-palace-tikida-taghazout-3.jpg" alt="Hotel 1">
+        <img src=" image/6a5b77ef_z.webp" alt="Hotel 2">
+        <img src=" image/XTG_19_027 - Lobby_Reception.webp" alt="Hotel 3">
+        <img src=" image/bar-pool-riu-palace-tikida-taghazout-3.jpg" alt="Hotel 4">
+        
+        <div class="C7"><span class="current">1</span> / 4</div>
+        <button class="nav-btn prev" onclick="changeImage('hotel', -1)">‹</button>
+        <button class="nav-btn next" onclick="changeImage('hotel', 1)">›</button>
+      </div>
+
+     
+      <div class="C6 pool-gallery">
+        <img src=" image/319440365.jpg" alt="Pool 1">
+        <img src=" image/XTG_19_016 - Pools.webp" alt="Pool 2">
+        <img src=" image/AGART-P0033-Executive-Suite-Pool-Private-Pool.16x9.webp"Pool 3>
+        
+        <div class="C7"><span class="current">1</span> / 3</div>
+        <button class="nav-btn prev" onclick="changeImage('pool', -1)">‹</button>
+        <button class="nav-btn next" onclick="changeImage('pool', 1)">›</button>
+      </div>
+
+     
+      <div class="C6 restaurants-gallery">
+        <img src=" image/0ac12d6d-7d85-4f14-a2bf-f63f8f9e88aeAGART_P0088_Dining_Tables_Layout.jpg" alt="Restaurants 1">
+        <img src=" image/e2c13fbe-1eb3-4c0b-b86b-eaa47674fa5avyY7RghQBdlJIWtZ-mjmBRLOf_yOXNnM8b7cKuxLpKBNz09aLsZHuLvRCi7usicn1EcHgvhAjKPeFkvRPA=s0.Jpeg" alt="Restaurants 2">
+        <img src=" image/b30ca28b-d531-4f9b-9ac8-5aa1d552cb8dAGART_P0091_Dining_Set-up.jpg" alt="Restaurants 3">
+        
+        <div class="C7"><span class="current">1</span> / 3</div>
+        <button class="nav-btn prev" onclick="changeImage('restaurants', -1)">‹</button>
+        <button class="nav-btn next" onclick="changeImage('restaurants', 1)">›</button>
+      </div>
+
+   
+      <div class="C6 golf-gallery">
+        <img src=" image/vale-lobo-ocean(7)_1.jpg" alt="Golf 1">
+        <img src="image/Taghazout Golf.jpg" alt="Golf 2">
+        <img src="image/Taghazout-Golf-8th-1200x800.jpg" alt="Golf 3">
+        <img src="image/Fotolia_4111757_M-1024x654.jpg" alt="Golf 4">
+        
+        <div class="C7"><span class="current">1</span> / 4</div>
+        <button class="nav-btn prev" onclick="changeImage('golf', -1)">‹</button>
+        <button class="nav-btn next" onclick="changeImage('golf', 1)">›</button>
+      </div>
+
+    
+      <div class="C6 sports-gallery">
+        <img src=" image/ed8cfb96_z.webp" alt="Sports 1">
+        <img src=" image/9fd806f6_z.webp" alt="Sports 2">
+        <img src=" image/df0ff1ef-29d5-43af-9558-d6383a1d6239zcfXGkYVcxfiOED7Z7d4EuafC8RwnWQIH6JeBFWdxCIm43nfqBlds72HJxoWJ1mjv766WQUj2Vo6Q6xDiw=s0.Jpeg" alt="Sports 3">
+        <img src=" image/17d172e9_z.webp" alt="Sport 4"> 
+        <div class="C7"><span class="current">1</span> / 4</div>
+        <button class="nav-btn prev" onclick="changeImage('sports', -1)">‹</button>
+        <button class="nav-btn next" onclick="changeImage('sports', 1)">›</button>
+      </div>
+
+
+        <div class="C6 spa-gallery">
+        <img src=" image/318966263.jpg" alt="Spa 1">
+        <img src=" image/74c2dea4-9b8b-4b98-8a42-54ad4f6858bbAGART_P0072_Spa_Jetted_Tub.jpg" alt="Spa 2">
+        <img src=" image/a878fc2e-4b73-4da7-bfa2-6a39b2a5a266AGART_P0064_Spa_Treatment_Entrance.jpg" alt="Spa 3">
+        
+        <div class="C7"><span class="current">1</span> / 3</div>
+        <button class="nav-btn prev" onclick="changeImage('spa', -1)">‹</button>
+        <button class="nav-btn next" onclick="changeImage('spa', 1)">›</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+// Object باش نتبعو الصورة النشطة لكل قسم
+const activeIndexes = {
+ hotel:0,
+  pool: 0,
+  restaurants: 0,
+  golf: 0,
+  sports: 0 ,
+  spa:0,
+};
+
+function changeImage(section, direction) {
+  const gallery = document.querySelector(`.${section}-gallery`);
+  const images = gallery.querySelectorAll('img');
+  const counter = gallery.querySelector('.current');
+  
+  // نخبيو الصورة الحالية
+  images[activeIndexes[section]].classList.remove('active');
+  
+  // نحسبو الصورة الجديدة
+  activeIndexes[section] += direction;
+  
+  // loop: إلا وصلنا للآخر نرجعو للأول
+  if (activeIndexes[section] >= images.length) {
+    activeIndexes[section] = 0;
+  }
+  if (activeIndexes[section] < 0) {
+    activeIndexes[section] = images.length - 1;
+  }
+  
+  // نبينو الصورة الجديدة
+  images[activeIndexes[section]].classList.add('active');
+  counter.textContent = activeIndexes[section] + 1;
+}
+
+// Initialize: نبينو الصورة الأولى من كل قسم
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.gallery-section').forEach(gallery => {
+    gallery.querySelectorAll('img')[0].classList.add('active');
+  });
+});
+</script>
+</main>
+
+<footer class="text-center py-4 mt-5" style="background:#000;color:#aaa;">
+  <p class="mb-1">© 2026 Black Frost Palace</p>
+  <div>
+    <a href="#" class="text-decoration-none mx-2">Instagram</a>
+    <a href="#" class="text-decoration-none mx-2">Facebook</a>
+    <a href="#" class="text-decoration-none mx-2">LinkedIn</a>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+</body>
+</html>
